@@ -1,0 +1,81 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram name="Página-1" id="6w6_Ib5nsR7QJneTQ1hg">
+    <mxGraphModel dx="-242" dy="2004" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TKpAqZsX1ceEm5btAiOm-24" style="edgeStyle=isometricEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" parent="1" source="TKpAqZsX1ceEm5btAiOm-2" target="TKpAqZsX1ceEm5btAiOm-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TKpAqZsX1ceEm5btAiOm-2" value="email:admin@admin.com&lt;div&gt;senha:123456&lt;/div&gt;" style="image;html=1;image=img/lib/clip_art/people/Suit_Man_Black_128x128.png;align=left;" parent="1" vertex="1">
+          <mxGeometry x="3050" y="160" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="TKpAqZsX1ceEm5btAiOm-17" style="edgeStyle=isometricEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2910.44" y="49.47" as="sourcePoint" />
+            <mxPoint x="2720.44" y="-60.53" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2890" y="-60.53" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKpAqZsX1ceEm5btAiOm-18" value="&lt;div&gt;Com o Toker - dados dos veiculos&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="TKpAqZsX1ceEm5btAiOm-17" vertex="1" connectable="0">
+          <mxGeometry x="0.2327" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKpAqZsX1ceEm5btAiOm-19" style="edgeStyle=isometricEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.125;exitY=0.125;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" parent="1" target="TKpAqZsX1ceEm5btAiOm-10" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2850" y="40" />
+              <mxPoint x="2780" y="-20" />
+              <mxPoint x="2820" y="20" />
+            </Array>
+            <mxPoint x="2890" y="60" as="sourcePoint" />
+            <mxPoint x="2730" y="-43.094010767584905" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKpAqZsX1ceEm5btAiOm-20" value="Altenticação&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="TKpAqZsX1ceEm5btAiOm-19" vertex="1" connectable="0">
+          <mxGeometry x="0.4429" y="1" relative="1" as="geometry">
+            <mxPoint x="32" y="17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKpAqZsX1ceEm5btAiOm-3" value="" style="image;html=1;image=img/lib/clip_art/computers/MacBook_128x128.png" parent="1" vertex="1">
+          <mxGeometry x="2890" y="40" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="TKpAqZsX1ceEm5btAiOm-15" style="edgeStyle=isometricEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="TKpAqZsX1ceEm5btAiOm-10" target="TKpAqZsX1ceEm5btAiOm-14" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKpAqZsX1ceEm5btAiOm-28" style="edgeStyle=isometricEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2651" y="-165.93" />
+              <mxPoint x="2641" y="-95.93" />
+            </Array>
+            <mxPoint x="2731" y="-65.93" as="sourcePoint" />
+            <mxPoint x="2481" y="-235.93" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKpAqZsX1ceEm5btAiOm-29" value="Endpoint veiculos" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="TKpAqZsX1ceEm5btAiOm-28" vertex="1" connectable="0">
+          <mxGeometry x="-0.0082" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKpAqZsX1ceEm5btAiOm-10" value="" style="image;html=1;image=img/lib/clip_art/computers/Server_Rack_128x128.png" parent="1" vertex="1">
+          <mxGeometry x="2660" y="-70" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="TKpAqZsX1ceEm5btAiOm-22" style="edgeStyle=isometricEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0.875;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="TKpAqZsX1ceEm5btAiOm-14" target="TKpAqZsX1ceEm5btAiOm-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TKpAqZsX1ceEm5btAiOm-14" value="Pega os dados do usuario e retorna um&amp;nbsp;&lt;div&gt;token JWT&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;POST /login[email, senha]&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;POST /administrador/criar [Perfil (adm, editor)]&lt;/div&gt;" style="image;html=1;image=img/lib/clip_art/computers/Software_128x128.png" parent="1" vertex="1">
+          <mxGeometry x="2570" y="60" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="TKpAqZsX1ceEm5btAiOm-27" value="GET/veiculos[lista paginada]&lt;div&gt;GET/veiculos/1[um veiculo]&lt;/div&gt;&lt;div&gt;POST/veiculos[Cadastrar]&lt;/div&gt;&lt;div&gt;PUT/veiculos/1 [Alterar]&lt;/div&gt;&lt;div&gt;DELETE/veiculos/1[apagar]&lt;/div&gt;" style="image;html=1;image=img/lib/clip_art/computers/Software_128x128.png;align=left;" parent="1" vertex="1">
+          <mxGeometry x="2390" y="-260" width="80" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
